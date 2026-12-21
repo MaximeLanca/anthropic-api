@@ -16,6 +16,18 @@ message = client.messages.create(
         }
     ]
 
+)   
+
+message = client.messages.create(
+    model = model,
+    max_tokens=1000,
+    messages = [
+        {
+            "role" : "user",
+            "context" : "Write another sentence"
+        }
+    ],
+
 )
 
 print(message.content[0].text)
