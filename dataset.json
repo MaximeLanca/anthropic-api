@@ -1,0 +1,11 @@
+[
+  {
+    "task": "Write a Python function that extracts the AWS region from an S3 bucket URL in the format 's3://bucket-name.region.amazonaws.com/key'. The function should return the region string."
+  },
+  {
+    "task": "Create a JSON object that represents an AWS IAM policy allowing a user to perform GetObject and PutObject actions only on S3 buckets with names starting with 'prod-'."
+  },
+  {
+    "task": "Write a regex pattern that matches valid AWS EC2 instance IDs, which follow the format of 'i-' followed by 8 or 17 hexadecimal characters."
+  }
+]
